@@ -1,3 +1,5 @@
+![Milo — Desktop AI coding assistant for macOS, Windows, and Linux with multi-agent workflows, project memory, code review, and browser companion](./assets/banner.png)
+
 # Milo
 
 **Milo** is a desktop AI coding assistant for **macOS**, **Windows**, and **Linux** that helps you code, research, review changes, and coordinate multi-step work across projects.
