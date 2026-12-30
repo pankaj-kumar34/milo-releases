@@ -1,8 +1,8 @@
 # Milo
 
-Your desktop AI assistant for coding, research, and getting multi-step work done across projects.
+**Milo** is a desktop AI coding assistant for **macOS**, **Windows**, and **Linux** that helps you code, research, review changes, and coordinate multi-step work across projects.
 
-Download the latest version for **macOS**, **Windows**, or **Linux** from the [Releases](../../releases) page.
+Download the latest version for macOS, Windows, or Linux from the [Releases](../../releases) page.
 
 ---
 
@@ -48,3 +48,22 @@ Visit the [Releases](../../releases) page and choose the installer for your plat
 - **macOS:** Apple Silicon (`arm64`) or Intel (`x64`) `.dmg`
 - **Windows:** `.exe` installer
 - **Linux:** `.AppImage`
+
+---
+
+## FAQ
+
+### What platforms does Milo support?
+Milo runs natively on **macOS** (Apple Silicon and Intel), **Windows**, and **Linux**.
+
+### Can Milo work across multiple repositories at once?
+Yes. Create a project pointing to a folder that lists your repositories, and Milo lets you attach them all in one click so agents can coordinate work across repos in one place.
+
+### Do I have to approve every action Milo takes?
+No — you're in control. You can choose between read-only, asking before changes, or automatic modes globally, per project, or for a single chat.
+
+### Can Milo remember my preferences across chats?
+Yes. Milo remembers useful preferences, habits, and project details, while keeping project-specific notes separate from unrelated projects. You can view, edit, or delete them anytime in Settings.
+
+### Does Milo include automatic updates?
+Yes. Milo notifies you when a new release is available so you can update right from the app.
